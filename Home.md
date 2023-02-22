@@ -21,7 +21,7 @@ services:
 
 ## PX4 Docker
 
-Ports ([reference](https://docs.px4.io/main/en/simulation/#sitl-simulation-environment):
+PX4 UDP Ports ([reference](https://docs.px4.io/main/en/simulation/#sitl-simulation-environment)):
 
 - 18570/udp: GCS
   - QGC comm link configuration: port: `14550`, server address: `127.0.0.1:18570`
