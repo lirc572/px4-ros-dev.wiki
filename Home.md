@@ -1,4 +1,4 @@
-## Commands
+## Jetson Docker
 
 Run the TensorFlow container on Jetson, with GPU support:
 
@@ -18,3 +18,12 @@ services:
             - NVIDIA_VISIBLE_DEVICES=all
         command: sleep infinity
 ```
+
+## PX4 Docker
+
+Ports ([reference](https://docs.px4.io/main/en/simulation/#sitl-simulation-environment):
+
+- 18570/udp: GCS
+  - QGC comm link configuration: port: `14550`, server address: `127.0.0.1:18570`
+- 14580/udp: Offboard
+  - MAVROS fcu_url: `udp://ros:14540@px4:14580`
