@@ -23,7 +23,9 @@ services:
 
 PX4 UDP Ports ([reference](https://docs.px4.io/main/en/simulation/#sitl-simulation-environment)):
 
-- 18570/udp: GCS
-  - QGC comm link configuration: port: `14550`, server address: `127.0.0.1:18570`
 - 14580/udp: Offboard
   - MAVROS fcu_url: `udp://ros:14540@px4:14580`
+- 18570/udp: GCS
+  - QGC comm link configuration: port: `14550`, server address: `127.0.0.1:18570` (see screenshot below)
+
+![image](https://user-images.githubusercontent.com/34601854/220738311-d9740d08-efb3-467a-9dd4-3ad12b0e38dc.png)
